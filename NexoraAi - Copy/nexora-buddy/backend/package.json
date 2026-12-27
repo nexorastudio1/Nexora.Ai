@@ -1,0 +1,17 @@
+{
+  "name": "nexora-buddy-backend",
+  "version": "1.0.0",
+  "description": "Authenticated backend API for Nexora AI chat, uploads, and isolated code execution",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
